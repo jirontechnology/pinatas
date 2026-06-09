@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piñatas Caceres - Tarjeta de Presentación Digital</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Fredoka (festive font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #2d124d 0%, #11051e 100%);
+        }
+        .font-festive {
+            font-family: 'Fredoka', sans-serif;
+        }
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            opacity: 0.85;
+            animation: fall linear forwards;
+        }
+        @keyframes fall {
+            to {
+                transform: translateY(105vh) rotate(360deg);
+            }
+        }
+        /* Custom neon border pulse for matching the vibe */
+        .neon-pulse {
+            box-shadow: 0 0 15px rgba(236, 72, 153, 0.4);
+            animation: pulse-pink 2s infinite;
+        }
+        @keyframes pulse-pink {
+            0%, 100% { box-shadow: 0 0 15px rgba(236, 72, 153, 0.4); }
+            50% { box-shadow: 0 0 25px rgba(236, 72, 153, 0.8); }
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen pb-12 overflow-x-hidden relative">
+
+    <!-- Container for Confetti -->
+    <div id="confetti-container" class="absolute inset-0 pointer-events-none z-50 overflow-hidden"></div>
+
+    <!-- MAIN CARD CONTAINER -->
+    <main class="max-w-md mx-auto px-4 pt-6">
+        
+        <!-- Interactive Business Card Mockup -->
+        <div class="bg-gradient-to-br from-indigo-900/90 via-purple-900/90 to-pink-900/90 rounded-3xl p-6 shadow-2xl border-4 border-yellow-400 relative overflow-hidden neon-pulse">
+            
+            <!-- Confetti SVG Background Elements -->
+            <div class="absolute inset-0 opacity-10 pointer-events-none">
+                <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Simple scattered circle placeholders representing confetti -->
+                    <circle cx="10%" cy="20%" r="5" fill="#FFE082"/>
+                    <circle cx="80%" cy="15%" r="8" fill="#F48FB1"/>
+                    <circle cx="50%" cy="40%" r="6" fill="#80DEEA"/>
+                    <circle cx="20%" cy="70%" r="7" fill="#81C784"/>
+                    <circle cx="85%" cy="80%" r="5" fill="#FFE082"/>
+                </svg>
+            </div>
+
+            <!-- Header Ribbons / Title -->
+            <div class="text-center relative z-10">
+                <!-- Festive banner style -->
+                <div class="inline-block bg-yellow-400 text-purple-950 font-festive font-black text-3xl px-6 py-2 rounded-2xl transform -rotate-1 shadow-lg border-2 border-white tracking-wider uppercase">
+                    Piñatas
+                </div>
+                <div class="block text-4xl font-festive font-extrabold tracking-widest text-white drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)] -mt-1">
+                    CACERES
+                </div>
+                <div class="text-xs bg-pink-600 text-white font-semibold py-1 px-3 rounded-full inline-block mt-2 uppercase tracking-widest border border-white/20">
+                    Somotillo, Nicaragua
+                </div>
+            </div>
+
+            <!-- Central Star Piñata Graphic (Vector/CSS generated) -->
+            <div class="flex justify-center my-6 relative z-10">
+                <div class="relative w-36 h-36 flex items-center justify-center animate-bounce" style="animation-duration: 4s;">
+                    <!-- Outer glowing ring -->
+                    <div class="absolute inset-0 rounded-full bg-yellow-400/30 blur-xl"></div>
+                    <!-- Core circle of Piñata Caceres -->
+                    <div class="w-24 h-24 rounded-full bg-white border-4 border-pink-500 flex flex-col items-center justify-center shadow-lg relative z-10">
+                        <span class="text-pink-600 font-festive font-bold text-lg leading-tight">Piñatas</span>
+                        <span class="text-blue-600 font-festive font-extrabold text-sm tracking-wide -mt-1">CACERES</span>
+                        <div class="text-[8px] text-purple-950 font-bold bg-yellow-400 px-1 rounded-sm mt-1">8507 - 5198</div>
+                    </div>
+                    <!-- Star Spikes (Decorative triangles) -->
+                    <div class="absolute w-0 h-0 border-l-[12px] border-r-[12px] border-b-[45px] border-l-transparent border-r-transparent border-b-yellow-400 -top-4 transform origin-bottom"></div>
+                    <div class="absolute w-0 h-0 border-l-[12px] border-r-[12px] border-b-[45px] border-l-transparent border-r-transparent border-b-pink-500 -right-4 top-1/2 -translate-y-1/2 transform rotate-90"></div>
+                    <div class="absolute w-0 h-0 border-l-[12px] border-r-[12px] border-b-[45px] border-l-transparent border-r-transparent border-b-cyan-400 -bottom-4 transform rotate-180"></div>
+                    <div class="absolute w-0 h-0 border-l-[12px] border-r-[12px] border-b-[45px] border-l-transparent border-r-transparent border-b-lime-400 -left-4 top-1/2 -translate-y-1/2 transform -rotate-90"></div>
+                </div>
+            </div>
+
+            <!-- Slogan & Intro -->
+            <p class="text-center font-festive text-yellow-300 text-xl font-bold mb-6 tracking-wide drop-shadow">
+                ¡Hacemos de tu fiesta algo espectacular! 🎉
+            </p>
+
+            <!-- Direct Quick Action Contacts -->
+            <div class="grid grid-cols-2 gap-3 mb-6 relative z-10">
+                <a href="https://wa.me/50585075198?text=Hola!%20Vi%20tu%20tarjeta%20digital%20y%20me%20gustar%C3%ADa%20hacer%20una%20consulta." 
+                   target="_blank" 
+                   class="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 transition-all py-3 px-4 rounded-xl text-sm font-bold shadow-lg border-b-4 border-emerald-800 active:translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+                </a>
+                <a href="tel:50585075198" 
+                   class="flex items-center justify-center gap-2 bg-cyan-600 hover:bg-cyan-500 transition-all py-3 px-4 rounded-xl text-sm font-bold shadow-lg border-b-4 border-cyan-800 active:translate-y-0.5">
+                    <i class="fa-solid fa-phone"></i> Llamar
+                </a>
+            </div>
+
+            <!-- Location Ribbon -->
+            <div class="bg-purple-950/80 rounded-xl p-3 flex items-start gap-3 border border-purple-500/30 text-xs md:text-sm">
+                <div class="bg-pink-600 text-white rounded-lg p-2 flex items-center justify-center">
+                    <i class="fa-solid fa-location-dot text-base"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-yellow-300">Ubicación física:</h4>
+                    <p class="text-gray-200">Frente a la parada de taxis, Somotillo, Nicaragua.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SHARE & INTERACT UTILS -->
+        <div class="flex justify-center gap-3 my-4">
+            <button onclick="triggerConfetti()" class="bg-pink-600 hover:bg-pink-500 text-white text-xs font-bold py-2 px-4 rounded-full flex items-center gap-2 shadow-md transition-all">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Lluvia de Fiesta
+            </button>
+            <button onclick="shareCard()" class="bg-yellow-400 hover:bg-yellow-300 text-purple-950 text-xs font-bold py-2 px-4 rounded-full flex items-center gap-2 shadow-md transition-all">
+                <i class="fa-solid fa-share-nodes"></i> Compartir Tarjeta
+            </button>
+        </div>
+
+        <!-- SECTIONS TABS -->
+        <div class="mt-8 bg-purple-950/50 rounded-2xl p-2 flex gap-1 border border-purple-800/40">
+            <button onclick="switchTab('servicios')" id="tab-servicios" class="flex-1 py-2 text-center text-sm font-bold rounded-xl bg-pink-600 text-white transition-all font-festive">
+                🛍️ Catálogo
+            </button>
+            <button onclick="switchTab('cotizador')" id="tab-cotizador" class="flex-1 py-2 text-center text-sm font-bold rounded-xl text-gray-400 hover:text-white transition-all font-festive">
+                🧮 Cotizador Express
+            </button>
+        </div>
+
+        <!-- SECTION: PRODUCT CATALOGUE -->
+        <div id="section-servicios" class="mt-6 space-y-4">
+            <h3 class="text-xl font-festive font-extrabold text-yellow-300 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-star"></i> Lo Que Ofrecemos:
+            </h3>
+
+            <!-- Grid de Categorías -->
+            <div class="grid grid-cols-2 gap-3">
+                
+                <!-- Piñatas -->
+                <div class="bg-purple-900/40 border border-purple-800/60 rounded-2xl p-4 flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-pink-500/20 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-2xl">🪅</span>
+                    </div>
+                    <h4 class="font-festive font-bold text-white text-base">Piñatas</h4>
+                    <p class="text-[11px] text-gray-300 mt-1">Diseños personalizados, estrellas tradicionales, personajes favoritos y tamaños a medida.</p>
+                </div>
+
+                <!-- Combos Piñateros -->
+                <div class="bg-purple-900/40 border border-purple-800/60 rounded-2xl p-4 flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-yellow-500/20 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-2xl">🎂</span>
+                    </div>
+                    <h4 class="font-festive font-bold text-white text-base">Combos</h4>
+                    <p class="text-[11px] text-gray-300 mt-1">El paquete completo: Piñata, dulces, globos, sorpresas y bebidas en un solo precio.</p>
+                </div>
+
+                <!-- Bolsas Dulceras -->
+                <div class="bg-purple-900/40 border border-purple-800/60 rounded-2xl p-4 flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-cyan-500/20 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-2xl">🍬</span>
+                    </div>
+                    <h4 class="font-festive font-bold text-white text-base">Bolsas Dulceras</h4>
+                    <p class="text-[11px] text-gray-300 mt-1">Bolsitas repletas de las golosinas más ricas y divertidas para todos los niños.</p>
+                </div>
+
+                <!-- Cosméticos -->
+                <div class="bg-purple-900/40 border border-purple-800/60 rounded-2xl p-4 flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center mb-3">
+                        <span class="text-2xl">💅</span>
+                    </div>
+                    <h4 class="font-festive font-bold text-white text-base">Cosméticos</h4>
+                    <p class="text-[11px] text-gray-300 mt-1">Maquillajes, accesorios infantiles, esmaltes y detalles ideales para sorpresas.</p>
+                </div>
+
+            </div>
+
+            <!-- Promo Banner -->
+            <div class="bg-gradient-to-r from-pink-600 to-purple-700 rounded-2xl p-4 mt-6 text-center border border-white/10 shadow-lg">
+                <span class="bg-yellow-400 text-purple-950 font-bold text-[10px] px-2.5 py-1 rounded-full uppercase tracking-wider">¡Atención Personalizada!</span>
+                <p class="text-sm font-semibold mt-2 text-white">¿Buscas un diseño especial que no ves aquí?</p>
+                <p class="text-xs text-gray-200 mt-1">Escríbenos directamente y te ayudamos a crearlo desde cero.</p>
+                <a href="https://wa.me/50585075198?text=Hola!%20Me%20interesa%20una%20pi%C3%B1ata%20personalizada." target="_blank" class="inline-block mt-3 bg-white text-pink-600 font-bold text-xs py-2 px-4 rounded-xl shadow-md hover:bg-yellow-300 hover:text-purple-950 transition-all">
+                    Cotizar Diseño Especial <i class="fa-solid fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- SECTION: INTERACTIVE QUOTER (COTIZADOR) -->
+        <div id="section-cotizador" class="mt-6 hidden">
+            <div class="bg-purple-900/30 border border-purple-800/60 rounded-3xl p-6">
+                <h3 class="text-xl font-festive font-extrabold text-yellow-300 mb-1 flex items-center gap-2">
+                    <i class="fa-solid fa-calculator"></i> Arma tu Combo Ideal
+                </h3>
+                <p class="text-xs text-gray-300 mb-6">Elige lo que necesitas para tu celebración y envíanos la cotización para confirmarte precios de inmediato.</p>
+
+                <form id="quote-form" onsubmit="sendQuoteToWhatsapp(event)" class="space-y-5 text-sm">
+                    
+                    <!-- 1. Select Piñata Style -->
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">🎈 1. Estilo de Piñata:</label>
+                        <select id="pinata-type" class="w-full bg-purple-950 border border-purple-700 rounded-xl p-3 text-white focus:ring-2 focus:ring-pink-500 focus:outline-none">
+                            <option value="Estrella Clásica (Grande)">Estrella Clásica (Grande) - ¡Recomendado!</option>
+                            <option value="Estrella Mediana">Estrella Mediana</option>
+                            <option value="Personaje Animado (Personalizada)">Personaje Animado Personalizado</option>
+                            <option value="Número de Cumpleaños">Número de Cumpleaños</option>
+                            <option value="No necesito Piñata (Solo dulces/cosméticos)">No necesito Piñata</option>
+                        </select>
+                    </div>
+
+                    <!-- 2. Candy Bags quantity -->
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">🍬 2. Cantidad de Bolsitas Dulceras:</label>
+                        <select id="candy-qty" class="w-full bg-purple-950 border border-purple-700 rounded-xl p-3 text-white focus:ring-2 focus:ring-pink-500 focus:outline-none">
+                            <option value="0 bolsitas">Ninguna</option>
+                            <option value="15 a 25 bolsitas">Paquete Chico (15 a 25 bolsas)</option>
+                            <option value="25 a 50 bolsitas">Paquete Mediano (25 a 50 bolsas)</option>
+                            <option value="50 a 80 bolsitas">Paquete Grande (50 a 80 bolsas)</option>
+                            <option value="Más de 80 bolsitas">Paquete Gigante (Más de 80 bolsas)</option>
+                        </select>
+                    </div>
+
+                    <!-- 3. Cosmetics Package -->
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">💅 3. ¿Incluir Cosméticos/Accesorios?:</label>
+                        <div class="grid grid-cols-1 gap-2">
+                            <label class="flex items-center gap-3 bg-purple-950/60 p-3 rounded-xl border border-purple-800/60 cursor-pointer">
+                                <input type="checkbox" id="cosmetics-check" class="w-5 h-5 rounded accent-pink-500 bg-purple-950 border-purple-700">
+                                <span>¡Sí! Quiero agregar cosméticos / sorpresas de belleza</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 4. Additional Message -->
+                    <div>
+                        <label class="block font-semibold text-gray-200 mb-2">✏️ Notas o Detalles adicionales:</label>
+                        <textarea id="additional-details" rows="2" placeholder="Ej: Cumpleaños de 5 años con tema de superhéroes..." class="w-full bg-purple-950 border border-purple-700 rounded-xl p-3 text-white focus:ring-2 focus:ring-pink-500 focus:outline-none placeholder-gray-500"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full bg-gradient-to-r from-pink-600 to-pink-500 hover:from-pink-500 hover:to-pink-400 text-white font-bold py-4 rounded-xl shadow-lg border-b-4 border-pink-800 active:translate-y-0.5 transition-all text-center flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Enviar mi Pedido por WhatsApp
+                    </button>
+
+                </form>
+            </div>
+        </div>
+
+        <!-- Custom Notification Modal (No Browser Alerts allowed) -->
+        <div id="custom-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-yellow-400 text-purple-950 font-bold py-3 px-6 rounded-full shadow-2xl z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 text-center text-sm flex items-center gap-2">
+            <i class="fa-solid fa-circle-check text-base"></i> <span id="toast-message">Copiado al portapapeles</span>
+        </div>
+
+    </main>
+
+    <!-- FOOTER / CREDITS -->
+    <footer class="text-center mt-12 text-xs text-purple-300 px-4 space-y-1">
+        <p>&copy; 2026 Piñatas Caceres. Todos los derechos reservados.</p>
+        <p>Somotillo, Chinandega, Nicaragua.</p>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        // Trigger initial festive confetti on load
+        window.onload = function() {
+            triggerConfetti();
+        };
+
+        // Confetti Generator function
+        function triggerConfetti() {
+            const container = document.getElementById('confetti-container');
+            container.innerHTML = ''; // clear previous
+            
+            const colors = ['#f43f5e', '#eab308', '#06b6d4', '#84cc16', '#a855f7', '#ffffff'];
+            
+            for (let i = 0; i < 60; i++) {
+                const confeto = document.createElement('div');
+                confeto.classList.add('confetti');
+                
+                // Random position & styling
+                confeto.style.left = Math.random() * 100 + 'vw';
+                confeto.style.top = '-' + (Math.random() * 20) + 'px';
+                confeto.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                
+                // Random size
+                const size = Math.random() * 8 + 6;
+                confeto.style.width = size + 'px';
+                confeto.style.height = size + 'px';
+                
+                // Random shapes (squares or circles)
+                if (Math.random() > 0.5) {
+                    confeto.style.borderRadius = '50%';
+                }
+                
+                // Random animation durations
+                confeto.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                confeto.style.animationDelay = (Math.random() * 1) + 's';
+                
+                container.appendChild(confeto);
+            }
+        }
+
+        // Section Tabs switcher
+        function switchTab(tabName) {
+            const tabServicios = document.getElementById('tab-servicios');
+            const tabCotizador = document.getElementById('tab-cotizador');
+            const secServicios = document.getElementById('section-servicios');
+            const secCotizador = document.getElementById('section-cotizador');
+
+            if (tabName === 'servicios') {
+                tabServicios.className = "flex-1 py-2 text-center text-sm font-bold rounded-xl bg-pink-600 text-white transition-all font-festive";
+                tabCotizador.className = "flex-1 py-2 text-center text-sm font-bold rounded-xl text-gray-400 hover:text-white transition-all font-festive";
+                secServicios.classList.remove('hidden');
+                secCotizador.classList.add('hidden');
+            } else {
+                tabCotizador.className = "flex-1 py-2 text-center text-sm font-bold rounded-xl bg-pink-600 text-white transition-all font-festive";
+                tabServicios.className = "flex-1 py-2 text-center text-sm font-bold rounded-xl text-gray-400 hover:text-white transition-all font-festive";
+                secCotizador.classList.remove('hidden');
+                secServicios.classList.add('hidden');
+            }
+        }
+
+        // Share Card action
+        function shareCard() {
+            const url = window.location.href;
+            
+            // Clipboard copy fall-back for preview/iframe env
+            const tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = url;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            
+            showToast("🔗 ¡Enlace de tarjeta copiado al portapapeles!");
+            triggerConfetti();
+        }
+
+        // Custom friendly Toast helper
+        function showToast(message) {
+            const toast = document.getElementById('custom-toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.innerText = message;
+            
+            toast.classList.remove('opacity-0', 'translate-y-20', 'pointer-events-none');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-20', 'pointer-events-none');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 3000);
+        }
+
+        // Handle Form Quote Submission
+        function sendQuoteToWhatsapp(event) {
+            event.preventDefault();
+
+            const pinata = document.getElementById('pinata-type').value;
+            const candy = document.getElementById('candy-qty').value;
+            const cosmetics = document.getElementById('cosmetics-check').checked ? "Sí, incluir sorpresas de cosméticos" : "No requiere cosméticos";
+            const details = document.getElementById('additional-details').value.trim() || "Sin detalles específicos.";
+
+            // Format WhatsApp Message
+            const baseMessage = `¡Hola Piñatas Cáceres! 🎈\nMe gustaría cotizar el siguiente combo personalizado:\n\n` +
+                                `⭐ *Piñata:* ${pinata}\n` +
+                                `🍬 *Bolsas Dulceras:* ${candy}\n` +
+                                `💅 *Cosméticos:* ${cosmetics}\n` +
+                                `✏️ *Notas adicionales:* ${details}\n\n` +
+                                `Quedo a la espera de su cotización. ¡Muchas gracias!`;
+
+            const encodedMessage = encodeURIComponent(baseMessage);
+            const phoneNumber = "50585075198"; // Country code + Nicaragua number
+
+            // Open WhatsApp link
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
